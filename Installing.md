@@ -5,13 +5,13 @@ your home folder.
 
 ## Requirements
 
-TeX Live 2024 or newer with LuaLaTeX, Biber, bib2gls (and a Java runtime),
+TeX Live 2024 or newer, with Romanian hyphenation (and French, for `lang=fr`), including LuaLaTeX, Biber, bib2gls (and a Java runtime),
 upmendex, KOMA-Script and the IBM Plex fonts (`plex`, `plex-otf`), plus `git`.
 `texign-ctl status` checks all of them and names what is missing:
 
 | System | Command |
 |---|---|
-| Arch | `sudo pacman -S texlive texlive-langeuropean biber jre-openjdk-headless` |
+| Arch | `sudo pacman -S texlive texlive-langeuropean texlive-langfrench biber jre-openjdk-headless` |
 | Debian / Ubuntu | `sudo apt install texlive-full default-jre-headless poppler-utils` |
 | TeX Live from tug.org | `tlmgr install scheme-medium plex plex-otf biber biblatex glossaries-extra bib2gls upmendex koma-script` |
 
@@ -30,6 +30,14 @@ rm -rf /tmp/texign
 | `--ref=v0.1.0` | one particular tag, branch or commit |
 | `--dev` | link to the clone itself, for working on Texign (`git pull` updates it) |
 | `--no-check` | skip the test build (not recommended) |
+
+After installing, check with:
+
+```bash
+texign doctor
+```
+
+Optional: `inotify-tools` for `texign watch`.
 
 ## Where things go
 
@@ -52,6 +60,12 @@ line to add to `~/.bashrc` or `~/.zshrc`.
 and only then makes it current; if the build fails, nothing changes. The
 three newest releases are kept. `texign-update --revert` swaps back to the
 previous one, and running it again returns.
+
+## Working on Texign itself
+
+`scripts/texign-ctl install --dev` from a clone links TeX and the commands to
+that clone, so changes apply at once and `git pull` updates it. `TEXIGN_HOME`
+and `TEXIGN_BIN` move the data and command folders, as the install test does.
 
 ## Removing
 

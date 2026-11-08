@@ -1,11 +1,25 @@
 **[Home](Home)**
 
-Using it
+Start
 - [Installing](Installing)
-- [Command reference](Command-reference)
-- [Citations](Citations)
-- [Build sequence](Build-sequence)
-- [Troubleshooting](Troubleshooting)
+- [Getting started](Getting-started)
+- [Document types](Document-types)
 
-Changing it
+Reference
+- [Command reference](Command-reference)
+- [LaTeX reference](LaTeX-reference)
+
+Writing
+- [Citations](Citations)
+- [Glossary and index](Glossary-and-index)
+- [Languages](Languages)
+- [Workflows](Workflows)
+
+Help
+- [Troubleshooting](Troubleshooting)
+- [Build sequence](Build-sequence)
+
+Inside
+- [Design](Design)
+- [Packages](Packages)
 - [Architecture](Architecture)
